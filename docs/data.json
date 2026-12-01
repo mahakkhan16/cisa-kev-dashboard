@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T19:39:15.616717+00:00",
-  "catalogVersion": "2026.11.27",
-  "dateReleased": "2026-11-27T18:03:12.5733Z",
-  "totalCount": 1808,
+  "generatedAt": "2026-12-01T00:33:32.139279+00:00",
+  "catalogVersion": "2026.11.30",
+  "dateReleased": "2026-11-30T19:44:39.2733Z",
+  "totalCount": 1810,
   "addedLast30Days": 44,
   "ransomwareLinkedCount": 362,
-  "overdueCount": 1801,
+  "overdueCount": 1804,
   "topVendors": [
     {
       "vendor": "Microsoft",
@@ -49,6 +49,26 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-125160",
+      "vendorProject": "TYPO3",
+      "product": "TYPO3 CMS",
+      "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability",
+      "dateAdded": "2026-11-30",
+      "dueDate": "2026-12-14",
+      "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-61500",
+      "vendorProject": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "dateAdded": "2026-11-30",
+      "dueDate": "2026-12-03",
+      "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-120705",
       "vendorProject": "OSGeo",
@@ -177,26 +197,6 @@
       "dateAdded": "2026-11-25",
       "dueDate": "2026-11-28",
       "shortDescription": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-132224",
-      "vendorProject": "Optimizely",
-      "product": "Web Experimentation",
-      "vulnerabilityName": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "dateAdded": "2026-11-24",
-      "dueDate": "2026-11-27",
-      "shortDescription": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-131914",
-      "vendorProject": "Idunno",
-      "product": "AntiCsrf",
-      "vulnerabilityName": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-11-24",
-      "dueDate": "2026-11-27",
-      "shortDescription": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
