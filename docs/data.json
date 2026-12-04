@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T14:02:05.276274+00:00",
-  "catalogVersion": "2026.11.30",
-  "dateReleased": "2026-11-30T19:44:39.2733Z",
-  "totalCount": 1810,
-  "addedLast30Days": 44,
+  "generatedAt": "2026-12-04T20:00:03.487161+00:00",
+  "catalogVersion": "2026.12.04",
+  "dateReleased": "2026-12-04T18:49:17.5459Z",
+  "totalCount": 1814,
+  "addedLast30Days": 47,
   "ransomwareLinkedCount": 362,
-  "overdueCount": 1806,
+  "overdueCount": 1807,
   "topVendors": [
     {
       "vendor": "Microsoft",
-      "count": 391
+      "count": 392
     },
     {
       "vendor": "Cisco",
@@ -49,6 +49,46 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-139934",
+      "vendorProject": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-80325",
+      "vendorProject": "Ping Identity",
+      "product": "PingIDM",
+      "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-80326",
+      "vendorProject": "Ping Identity",
+      "product": "PingIDM",
+      "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-87887",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-03",
+      "dueDate": "2026-12-17",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-125160",
       "vendorProject": "TYPO3",
@@ -157,46 +197,6 @@
       "dateAdded": "2026-11-25",
       "dueDate": "2026-11-28",
       "shortDescription": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-133275",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-11-28",
-      "shortDescription": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-133311",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab Weak Authentication Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-12-09",
-      "shortDescription": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-133303",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab XML Injection Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-11-28",
-      "shortDescription": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-133323",
-      "vendorProject": "Mitel",
-      "product": "MiCollab",
-      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-11-28",
-      "shortDescription": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
