@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T04:55:57.372151+00:00",
-  "catalogVersion": "2026.12.10",
-  "dateReleased": "2026-12-10T20:48:33.5411Z",
-  "totalCount": 1825,
-  "addedLast30Days": 46,
+  "generatedAt": "2026-12-12T04:41:17.475999+00:00",
+  "catalogVersion": "2026.12.11",
+  "dateReleased": "2026-12-11T20:18:40.5654Z",
+  "totalCount": 1826,
+  "addedLast30Days": 47,
   "ransomwareLinkedCount": 364,
   "overdueCount": 1813,
   "topVendors": [
@@ -49,6 +49,16 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-140097",
+      "vendorProject": "Vite",
+      "product": "Vite",
+      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14",
+      "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-136858",
       "vendorProject": "JetBrains",
@@ -187,16 +197,6 @@
       "dateAdded": "2026-12-04",
       "dueDate": "2026-12-07",
       "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-87887",
-      "vendorProject": "Acronis",
-      "product": "Acronis Backup",
-      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-03",
-      "dueDate": "2026-12-17",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
