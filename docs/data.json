@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T09:02:11.303422+00:00",
-  "catalogVersion": "2026.12.11",
-  "dateReleased": "2026-12-11T20:18:40.5654Z",
-  "totalCount": 1826,
-  "addedLast30Days": 45,
-  "ransomwareLinkedCount": 364,
+  "generatedAt": "2026-12-16T05:20:42.866634+00:00",
+  "catalogVersion": "2026.12.15",
+  "dateReleased": "2026-12-15T17:48:53.3599Z",
+  "totalCount": 1828,
+  "addedLast30Days": 47,
+  "ransomwareLinkedCount": 366,
   "overdueCount": 1822,
   "topVendors": [
     {
@@ -49,6 +49,26 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-142119",
+      "vendorProject": "ONLYOFFICE",
+      "product": "Workspace",
+      "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
+      "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-123903",
+      "vendorProject": "Broadcom",
+      "product": "VMware vCenter Server",
+      "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
+      "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-140097",
       "vendorProject": "Vite",
@@ -177,26 +197,6 @@
       "dateAdded": "2026-12-04",
       "dueDate": "2026-12-07",
       "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-80325",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "dateAdded": "2026-12-04",
-      "dueDate": "2026-12-07",
-      "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-80326",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "dateAdded": "2026-12-04",
-      "dueDate": "2026-12-07",
-      "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
