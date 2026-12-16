@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T05:20:42.866634+00:00",
-  "catalogVersion": "2026.12.15",
-  "dateReleased": "2026-12-15T17:48:53.3599Z",
-  "totalCount": 1828,
-  "addedLast30Days": 47,
+  "generatedAt": "2026-12-16T20:30:53.932067+00:00",
+  "catalogVersion": "2026.12.16",
+  "dateReleased": "2026-12-16T17:50:52.8355Z",
+  "totalCount": 1849,
+  "addedLast30Days": 68,
   "ransomwareLinkedCount": 366,
   "overdueCount": 1822,
   "topVendors": [
@@ -13,19 +13,19 @@
     },
     {
       "vendor": "Cisco",
-      "count": 105
+      "count": 106
     },
     {
       "vendor": "Apple",
-      "count": 96
+      "count": 98
     },
     {
       "vendor": "Adobe",
-      "count": 83
+      "count": 84
     },
     {
       "vendor": "Google",
-      "count": 77
+      "count": 78
     },
     {
       "vendor": "Oracle",
@@ -33,7 +33,7 @@
     },
     {
       "vendor": "Apache",
-      "count": 43
+      "count": 45
     },
     {
       "vendor": "Ivanti",
@@ -41,7 +41,7 @@
     },
     {
       "vendor": "Fortinet",
-      "count": 33
+      "count": 34
     },
     {
       "vendor": "Linux",
@@ -50,153 +50,153 @@
   ],
   "recentEntries": [
     {
-      "cveID": "CVE-2026-142119",
-      "vendorProject": "ONLYOFFICE",
-      "product": "Workspace",
-      "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "dateAdded": "2026-12-15",
-      "dueDate": "2026-12-18",
-      "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "cveID": "CVE-2022-32793",
+      "vendorProject": "Apple",
+      "product": "Multiple Products",
+      "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-123903",
-      "vendorProject": "Broadcom",
-      "product": "VMware vCenter Server",
-      "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-15",
-      "dueDate": "2026-12-18",
-      "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "cveID": "CVE-2022-26771",
+      "vendorProject": "Apple",
+      "product": "Multiple Products",
+      "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-140097",
-      "vendorProject": "Vite",
-      "product": "Vite",
-      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-11",
-      "dueDate": "2026-12-14",
-      "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "cveID": "CVE-2024-3157",
+      "vendorProject": "Google",
+      "product": "Chromium",
+      "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-30",
+      "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-136858",
-      "vendorProject": "JetBrains",
-      "product": "TeamCity",
-      "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "dateAdded": "2026-12-10",
-      "dueDate": "2026-12-13",
-      "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "cveID": "CVE-2026-120017",
+      "vendorProject": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-147577",
-      "vendorProject": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-10",
-      "dueDate": "2026-12-13",
-      "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "cveID": "CVE-2025-29927",
+      "vendorProject": "Vercel",
+      "product": "Next.js",
+      "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-0342",
-      "vendorProject": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "dateAdded": "2026-12-10",
-      "dueDate": "2026-12-24",
-      "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "cveID": "CVE-2026-86934",
+      "vendorProject": "Claris",
+      "product": "FileMaker Server",
+      "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-105519",
-      "vendorProject": "Microsoft",
-      "product": "Windows",
-      "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "dateAdded": "2026-12-10",
-      "dueDate": "2026-12-13",
-      "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "cveID": "CVE-2026-58072",
+      "vendorProject": "Veeam",
+      "product": "Service Provider Console",
+      "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-23871",
-      "vendorProject": "Meta Platforms",
-      "product": "WhatsApp",
-      "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "dateAdded": "2026-12-09",
-      "dueDate": "2026-12-23",
-      "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "cveID": "CVE-2026-58073",
+      "vendorProject": "Veeam",
+      "product": "Service Provider Console",
+      "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-52910",
-      "vendorProject": "Linux",
-      "product": "Kernel",
-      "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "dateAdded": "2026-12-09",
-      "dueDate": "2026-12-12",
-      "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-142748",
-      "vendorProject": "Microsoft",
-      "product": ".NET Framework",
-      "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
-      "dateAdded": "2026-12-09",
-      "dueDate": "2026-12-12",
-      "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-      "knownRansomwareCampaignUse": "Known"
-    },
-    {
-      "cveID": "CVE-2026-145717",
+      "cveID": "CVE-2026-41225",
       "vendorProject": "F5",
-      "product": "BIG-IP APM",
-      "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "dateAdded": "2026-12-09",
-      "dueDate": "2026-12-12",
-      "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "product": "BIG-IP",
+      "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-144435",
-      "vendorProject": "F5",
-      "product": "AI Guardrails and Red Team",
-      "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "dateAdded": "2026-12-09",
-      "dueDate": "2026-12-23",
-      "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "cveID": "CVE-2025-54249",
+      "vendorProject": "Adobe",
+      "product": "Experience Manager",
+      "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-30",
+      "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-131530",
-      "vendorProject": "Cisco",
-      "product": "Secure Email Gateway",
-      "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "dateAdded": "2026-12-09",
-      "dueDate": "2026-12-12",
-      "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "cveID": "CVE-2025-4576",
+      "vendorProject": "Liferay",
+      "product": "Portal and DXP",
+      "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry\u2019s cover image caption. The script could execute in a user\u2019s browser.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-145693",
-      "vendorProject": "Microsoft",
-      "product": "Exchange Server",
-      "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "dateAdded": "2026-12-07",
-      "dueDate": "2026-12-10",
-      "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "cveID": "CVE-2025-4123",
+      "vendorProject": "Grafana",
+      "product": "Grafana",
+      "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-30",
+      "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user\u2019s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
-      "cveID": "CVE-2026-139934",
-      "vendorProject": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-04",
-      "dueDate": "2026-12-07",
-      "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "cveID": "CVE-2025-4388",
+      "vendorProject": "Liferay",
+      "product": "Portal and DXP",
+      "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user\u2019s browser.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-46337",
+      "vendorProject": "ADOdb",
+      "product": "ADOdb",
+      "vulnerabilityName": "ADOdb SQL Injection Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2024-38474",
+      "vendorProject": "Apache",
+      "product": "HTTP Server",
+      "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server\u2019s rewrite rules and configuration.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
