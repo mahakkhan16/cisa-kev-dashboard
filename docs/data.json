@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T17:25:00.566723+00:00",
-  "catalogVersion": "2026.12.16",
-  "dateReleased": "2026-12-16T20:17:57.528Z",
-  "totalCount": 1850,
-  "addedLast30Days": 69,
+  "generatedAt": "2026-12-18T17:00:31.461125+00:00",
+  "catalogVersion": "2026.12.17",
+  "dateReleased": "2026-12-17T20:04:47.4534Z",
+  "totalCount": 1853,
+  "addedLast30Days": 71,
   "ransomwareLinkedCount": 366,
-  "overdueCount": 1822,
+  "overdueCount": 1823,
   "topVendors": [
     {
       "vendor": "Microsoft",
@@ -49,6 +49,36 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-151754",
+      "vendorProject": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-154269",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-133146",
+      "vendorProject": "Ping Identity",
+      "product": "PingAM",
+      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2022-32793",
       "vendorProject": "Apple",
@@ -167,36 +197,6 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-30",
       "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user\u2019s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-4388",
-      "vendorProject": "Liferay",
-      "product": "Portal and DXP",
-      "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user\u2019s browser.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-46337",
-      "vendorProject": "ADOdb",
-      "product": "ADOdb",
-      "vulnerabilityName": "ADOdb SQL Injection Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2024-38474",
-      "vendorProject": "Apache",
-      "product": "HTTP Server",
-      "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server\u2019s rewrite rules and configuration.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
