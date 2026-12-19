@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T17:00:31.461125+00:00",
-  "catalogVersion": "2026.12.17",
-  "dateReleased": "2026-12-17T20:04:47.4534Z",
-  "totalCount": 1853,
-  "addedLast30Days": 71,
+  "generatedAt": "2026-12-19T16:11:27.699507+00:00",
+  "catalogVersion": "2026.12.18",
+  "dateReleased": "2026-12-18T19:46:51.5617Z",
+  "totalCount": 1861,
+  "addedLast30Days": 75,
   "ransomwareLinkedCount": 366,
   "overdueCount": 1823,
   "topVendors": [
@@ -49,6 +49,106 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-152070",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-152079",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146888",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146879",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146868",
+      "vendorProject": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146859",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146857",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155117",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155111",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155112",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2026-12-21",
+      "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-151754",
       "vendorProject": "Barracuda Networks",
@@ -97,106 +197,6 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2024-3157",
-      "vendorProject": "Google",
-      "product": "Chromium",
-      "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-120017",
-      "vendorProject": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-29927",
-      "vendorProject": "Vercel",
-      "product": "Next.js",
-      "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-86934",
-      "vendorProject": "Claris",
-      "product": "FileMaker Server",
-      "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-58072",
-      "vendorProject": "Veeam",
-      "product": "Service Provider Console",
-      "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-58073",
-      "vendorProject": "Veeam",
-      "product": "Service Provider Console",
-      "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-41225",
-      "vendorProject": "F5",
-      "product": "BIG-IP",
-      "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-54249",
-      "vendorProject": "Adobe",
-      "product": "Experience Manager",
-      "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-4576",
-      "vendorProject": "Liferay",
-      "product": "Portal and DXP",
-      "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry\u2019s cover image caption. The script could execute in a user\u2019s browser.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2025-4123",
-      "vendorProject": "Grafana",
-      "product": "Grafana",
-      "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user\u2019s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
