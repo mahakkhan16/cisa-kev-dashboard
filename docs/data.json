@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T18:20:41.487492+00:00",
+  "generatedAt": "2026-12-24T18:00:14.707306+00:00",
   "catalogVersion": "2026.12.23",
   "dateReleased": "2026-12-23T17:48:01.4745Z",
   "totalCount": 1867,
-  "addedLast30Days": 77,
+  "addedLast30Days": 75,
   "ransomwareLinkedCount": 366,
-  "overdueCount": 1852,
+  "overdueCount": 1854,
   "topVendors": [
     {
       "vendor": "Microsoft",
