@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T23:25:31.866720+00:00",
-  "catalogVersion": "2026.12.30",
-  "dateReleased": "2026-12-30T15:51:05.4745Z",
-  "totalCount": 1882,
-  "addedLast30Days": 74,
+  "generatedAt": "2026-12-31T19:11:26.972068+00:00",
+  "catalogVersion": "2026.12.31",
+  "dateReleased": "2026-12-31T16:00:17.7836Z",
+  "totalCount": 1883,
+  "addedLast30Days": 73,
   "ransomwareLinkedCount": 366,
-  "overdueCount": 1861,
+  "overdueCount": 1865,
   "topVendors": [
     {
       "vendor": "Microsoft",
@@ -49,6 +49,16 @@
     }
   ],
   "recentEntries": [
+    {
+      "cveID": "CVE-2026-160777",
+      "vendorProject": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "vulnerabilityName": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-31",
+      "dueDate": "2027-01-03",
+      "shortDescription": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-107105",
       "vendorProject": "Trellix",
@@ -187,16 +197,6 @@
       "dateAdded": "2026-12-28",
       "dueDate": "2026-12-31",
       "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-155261",
-      "vendorProject": "Rocket Software",
-      "product": "Rocket Terminal Emulator",
-      "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "dateAdded": "2026-12-28",
-      "dueDate": "2026-12-31",
-      "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "knownRansomwareCampaignUse": "Unknown"
     }
   ]
